@@ -165,7 +165,7 @@ To understand more about the nature of therapy (and self-actualization in genera
 - Carl Rogers, [_On Becoming a Person: A Therapist's View of Psychotherapy_](https://www.goodreads.com/book/show/174879.On_Becoming_a_Person), 1961.
 - David D. Burns, [_Feeling Good: The New Mood Therapy_](https://www.goodreads.com/book/show/46674.Feeling_Good), 1980.
 
-[^og]: OG: [original](https://www.urbandictionary.com/define.php?term=OG), clasic, etc.
+[^og]: OG: [original](https://www.urbandictionary.com/define.php?term=OG), classic, etc.
 
 If you're into self-help at all, this book kept me sane:
 - Oliver Burkeman, [_Four Thousand Weeks: Time Management for Mortals_](https://www.goodreads.com/book/show/54785515-four-thousand-weeks), 2021.
