@@ -8,9 +8,7 @@ I was from Thailand. I did my undergrad and masters at MIT.
 
 You can contact me at [t.chomphoochan@gmail.com](mailto:t.chomphoochan@gmail.com).
 
-My resume is available at [tcpc.me/resume](/resume).
-
-If I know you, feel free to [add me on Facebook](https://www.facebook.com/aquablitz11). You can also find me on [GitHub](https://github.com/tchomphoochan) and [LinkedIn](https://www.linkedin.com/in/tcpc/).
+My resume is available at [tcpc.me/resume](/resume). You can also find me on [LinkedIn](https://www.linkedin.com/in/tcpc/).
 
 [citadel]: https://www.linkedin.com/company/citadel-llc/
 
