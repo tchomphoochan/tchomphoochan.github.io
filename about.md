@@ -120,11 +120,13 @@ I briefly attended [Cranbrook Kingswood Upper School](https://schools.cranbrook.
 | ----------- | ---------- | ------------------------------------------------------------ |
 | Fall 2022   | 6.2050     | Digital Systems Laboratory ([project](/fpga-ray-marcher))    |
 |             | 6.8370     | Advanced Computational Photography                           |
-|             | 21M.385    | Interactive Music Systems                                    |
+|             | 21M.385    | Interactive Music Systems ([project][ims-proj])              |
 | Spring 2023 | 6.1920     | Constructive Computer Architecture                           |
 |             | 6.2000     | Electrical Circuits: Modeling and Design of Physical Systems |
 |             | 6.5660     | Computer Systems Security                                    |
 |             | 24.131     | Ethics of Technology                                         |
+
+[ims-proj]: https://sites.mit.edu/musictech/blog/harmonious/
 
 #### Senior Year
 
